@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên: ** Đặng Việt Dũng
+- **Lớp: ** CNTT1
+- **Link repository: ** [github.com/Duznglmao/HN-KS25-CNTT1_CTDL-GT_H01](https://github.com/Duznglmao/HN-KS25-CNTT1_CTDL-GT_H01)
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
@@ -21,7 +21,6 @@
 
 ```text
 (Dán kết quả vào đây – xoá dòng này)
-
 ```
 
 ## 4.8. Kiểm chứng và phân tích
@@ -30,22 +29,21 @@
 
 ```text
 (Dán toàn bộ kết quả vào đây – xoá dòng này)
-
 ```
 
-| Trường hợp | Đúng/Sai so với Mục 4.6 | Nếu Sai: chỗ sai |
-|---|---|---|
-| TH1. Hàng rỗng | | |
-| TH2. Hàng chỉ có 1 khách tiêm, khách tiêm đó rời hàng | | |
-| TH3. Khách tiêm cuối rời hàng, sau đó thêm 1 khách tiêm mới | | |
-| TH4. Mã tiêm chủng không có trong hàng | | |
+| Trường hợp                                                          | Đúng/Sai so với Mục 4.6 | Nếu Sai: chỗ sai |
+| ---------------------------------------------------------------------- | --------------------------- | ------------------ |
+| TH1. Hàng rỗng                                                       |                             |                    |
+| TH2. Hàng chỉ có 1 khách tiêm, khách tiêm đó rời hàng       |                             |                    |
+| TH3. Khách tiêm cuối rời hàng, sau đó thêm 1 khách tiêm mới |                             |                    |
+| TH4. Mã tiêm chủng không có trong hàng                           |                             |                    |
 
 ### b) Độ phức tạp của roi_hang
 
-| Bước | Độ phức tạp (xấu nhất) | Lý do (một câu) |
-|---|---|---|
-| Tìm node có giá trị value | | |
-| Gỡ node khỏi hàng (đã biết node đó và node đứng trước) | | |
+| Bước                                                              | Độ phức tạp (xấu nhất) | Lý do (một câu) |
+| ------------------------------------------------------------------- | ---------------------------- | ------------------ |
+| Tìm node có giá trị value                                       |                              |                    |
+| Gỡ node khỏi hàng (đã biết node đó và node đứng trước) |                              |                    |
 
 Đổi sang danh sách liên kết đôi, độ phức tạp của cả roi_hang có giảm không? Vì sao?
 
